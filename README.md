@@ -1,15 +1,18 @@
 # Nusantara Nitro — Kart Racer
 
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/ysarmyy10/nusantara-kart-racer/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/ysarmyy10/nusantara-kart-racer/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
 A single-file, offline, desktop kart racer built for the Make.fun
-`best-kart-racer-game-20261222-1600` bounty. No paid or external assets,
-no network requests: everything (track, karts, trees, HUD) is drawn on a
-canvas at runtime.
+[best-kart-racer-game-20261222-1600 bounty](https://make.fun/bounty/best-kart-racer-game-20261222-1600).
+No paid or external assets, no network requests: everything (track, karts,
+trees, HUD) is drawn on a canvas at runtime.
 
 ![Track](screenshots/track.png)
 ![Starting grid](screenshots/grid.png)
 ![Boost item pad](screenshots/item.png)
 ![Lap 2](screenshots/lap.png)
-![Finish standings](screenshots/finish.png)
 
 ## Play
 
@@ -19,11 +22,11 @@ Option A — just open the game file in a desktop browser:
 game/index.html
 ```
 
-Option B — serve it with the included entrypoint (Node 22.18+, no dependencies):
+Option B — serve it locally (Node 22, no dependencies):
 
 ```
-node main.ts
-# open http://localhost:4173/
+node serve.ts
+# open http://localhost:8080/
 ```
 
 ## Controls
@@ -51,10 +54,11 @@ node main.ts
 ## Structure
 
 ```
-main.ts            entrypoint: serves game/index.html (no dependencies)
+main.ts            entrypoint: builds the dossier (no dependencies)
+serve.ts           local static server for game/
 game/index.html    the whole game, offline, no network assets
 vendor/makefun-game.ts  official kit file, unmodified
-screenshots/       real render screenshots (track, grid, item, lap, finish)
+screenshots/       real render screenshots (track, grid, item, lap)
 LICENSE            MIT
 ```
 
